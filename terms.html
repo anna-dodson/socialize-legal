@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Socialize Terms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work, a short legal document
+   IDEA a plain printed terms sheet, twin of the privacy policy
+   PICTURE none needed; the summary box is the anchor
+   COLOUR white, ink #14161a, deep teal #0b5d63; night #0d1416
+   TYPE Libre Caslon Text title + Inter body
+   LAYOUT single readable column, summary box under the title */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7eeee);--muted:light-dark(#4a5258,#a7b4b5);--accent:light-dark(#0b5d63,#5fc2c8);--rule:light-dark(#dfe3e5,#24323a);--panel:light-dark(#f2f7f7,#132024)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.wrap{max-width:720px;margin:0 auto;padding-block:clamp(32px,6vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font:400 clamp(32px,6vw,46px)/1.08 "Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;margin:0 0 10px}
+.meta{color:var(--muted);font-size:15px;margin:0 0 28px}
+.summary{background:var(--panel);border-left:3px solid var(--accent);padding:18px 20px;border-radius:4px;margin:0 0 36px}
+.summary p{margin:0}
+h2{font-weight:600;font-size:19px;margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--rule)}
+p,li{max-width:66ch}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Socialize terms of service</h1>
+  <p class="meta">Effective December 5, 2026</p>
+
+  <div class="summary">
+    <p>Socialize is a private, personal Mac app that shows its developer the statistics of her own social media accounts. It is not sold or offered to anyone else.</p>
+  </div>
+
+  <h2>The app</h2>
+  <p>Socialize connects to the developer's own TikTok, Instagram and YouTube accounts through their official APIs. It displays follower counts and the performance of her posts. It does not post, comment, follow, message or change anything on any account.</p>
+
+  <h2>Who may use it</h2>
+  <p>The app is used only by its developer, the creator behind TikTok @anna.does.everything and Instagram @aedod_, with accounts she owns. It is not distributed to the public.</p>
+
+  <h2>Platform rules</h2>
+  <p>Use of each platform's data through the app is also subject to that platform's own terms and developer policies, including TikTok's Terms of Service and Developer Terms. Those terms take priority where they apply.</p>
+
+  <h2>Data</h2>
+  <p>How data is handled is described in the Socialize privacy policy. In short: it stays on the developer's Mac and is never sold or shared.</p>
+
+  <h2>No warranty</h2>
+  <p>The app is provided as is, for personal use, without any warranty. Numbers shown come from the platforms and may be delayed, rounded or unavailable.</p>
+
+  <h2>Ending access</h2>
+  <p>Access can be withdrawn at any time by disconnecting an account in the app, or by removing the app from the list of connected apps in the platform's settings.</p>
+
+  <h2>Changes</h2>
+  <p>If these terms change, the new version will be posted at this same address with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions can be sent to the developer through TikTok @anna.does.everything or Instagram @aedod_.</p>
+
+  <p class="foot">Socialize is an independent personal project and is not affiliated with TikTok, Instagram, Meta or Google.</p>
+</main>
+</body>
+</html>
